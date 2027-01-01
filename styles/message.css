@@ -1,0 +1,248 @@
+.twin-heart-icon {
+    width: 25px;
+    height: 25px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/messages-square.svg") center / contain no-repeat;
+    mask: url("../icons/messages-square.svg") center / contain no-repeat;
+}
+.heart-icon {
+    width: 35px;
+    height: 35px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/scribble-heart-classic-plotcaster.svg") center / contain no-repeat;
+    mask: url("../icons/scribble-heart-classic-plotcaster.svg") center / contain no-repeat;
+}
+main {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.love-message-btn::before,
+.button-section::before,
+.message-dialog::before {
+    content: "";
+    width: 100%;
+    padding: 1px;
+    position: absolute;
+    left: 0;
+    top: 0;
+    border-radius: inherit;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        transparent,
+        #A9C7E8,
+        transparent,
+        #A9C7E8,
+        transparent
+    );
+    mask: linear-gradient(white 0 0) content-box,
+    linear-gradient(white 0 0);
+    mask-composite: exclude;
+}
+.icon-container::after,
+.dialog-header::after {
+    content: "";
+    width: 100%;
+    height: 1px;
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #A9C7E8 20%,
+        #A9C7E8 80%,
+        transparent
+    )
+}
+.love-message-btn,
+.button-section {
+    background-color: #1B2D49;
+    width: 100%;
+    height: 130px;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    padding: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    position: relative;
+}
+.button-section {
+    height: 110px;
+}
+.icon-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    height: 100%;
+    width: 100%;
+}
+.button-title,
+.other-btn-title {
+    color: #A9C7E8;
+    font-size: 13px;
+    filter: drop-shadow(0 0 10px #A9C7E8);
+    font-family: 'playfair display', serif;
+    font-weight: 600;
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.other-btn-title {
+    font-size: 10px;
+    text-align: center;
+}
+.sad-icon {
+     width: 25px;
+    height: 25px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/cloud-rain.svg") center / contain no-repeat;
+    mask: url("../icons/cloud-rain.svg") center / contain no-repeat;
+}
+.mad-icon {
+     width: 25px;
+    height: 25px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/flame.svg") center / contain no-repeat;
+    mask: url("../icons/flame.svg") center / contain no-repeat;
+}
+.miss-icon {
+     width: 25px;
+    height: 25px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/heart-pulse.svg") center / contain no-repeat;
+    mask: url("../icons/heart-pulse.svg") center / contain no-repeat;
+}
+.bored-icon {
+     width: 25px;
+    height: 25px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/coffee.svg") center / contain no-repeat;
+    mask: url("../icons/coffee.svg") center / contain no-repeat;
+}
+.other-btns {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+}
+.msg-icon {
+     width: 25px;
+    height: 25px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/message-square-more.svg") center / contain no-repeat;
+    mask: url("../icons/message-square-more.svg") center / contain no-repeat;
+}
+.close-icon {
+     width: 25px;
+    height: 25px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/x.svg") center / contain no-repeat;
+    mask: url("../icons/x.svg") center / contain no-repeat;
+}
+.message-dialog[open] {
+    background-color: #1B2D49;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.4);
+    width: 80%;
+    height: 180px;
+    border-radius: 20px;
+    padding: 15px;
+    border: none;
+    outline: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    overflow: visible;
+}
+.dialog-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    padding-bottom: 10px;
+}
+.close-icon {
+    position: absolute;
+    top: -5px;
+    right: -5px;
+    width: 17px;
+    height: 17px;
+}
+.header-title {
+    color: #A9C7E8;
+    font-weight: 600;
+    font-style: italic;
+    border-left: solid 1px #D9E8F7;
+    filter: drop-shadow(0 0 8px #A9C7E8);
+    padding-left: 10px;
+}
+.dialog-main {
+    width: 100%;
+    height: 100%;   
+}
+.pre-message {
+    color: #6685AB;
+    font-size: 12px;
+    font-weight: bold;
+    font-style: italic;
+}
+.main-message {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #A9C7E8;
+    font-size: 18px;
+    filter: drop-shadow(0 0 10px #A9C7E8);
+    font-family: 'playfair display', serif;
+    font-weight: 700;
+    font-style: italic;
+    text-align: center;
+}
+.love-message-btn,
+.button-section {
+    filter: brightness(1);
+    transition: all 0.15s ease;
+}
+.love-message-btn:active,
+.button-section:active {
+    filter: brightness(0.8);
+}
+.sad-label {
+    color: rgb(55, 55, 238);
+    font-weight: 700;
+}
+.mad-label {
+    color: rgb(230, 52, 52);
+    font-weight: 700;
+}
+.miss-label {
+    color: rgb(123, 79, 245);
+    font-weight: 700;
+}
+.bored-label {
+    color: rgb(233, 150, 56);
+    font-weight: 700;
+}
+.curious-label {
+    color: rgb(224, 222, 55);
+    font-weight: 700;
+}

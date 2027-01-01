@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/general.css" />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/timeline.css" />
+    <title>Our Relationship Timeline</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="left-section">
+          <div class="glow-wrap">
+            <div class="twin-heart-icon"></div>
+          </div>
+
+          <div class="title">
+            <h1>Relationship Timeline</h1>
+            <p>KEEP TRACK ON THE TIME WE'VE SPENT TOGETHER</p>
+          </div>
+        </div>
+        <div class="right-section">
+          <button class="music-toggle-btn js-music-btn">
+            <div class="glow-wrap">
+              <div class="music-icon-off js-music-icon"></div>
+            </div>
+          </button>
+          <a href="welcome.html">
+            <button class="back-btn">
+              <div class="glow-wrap">
+                <div class="back-icon"></div>
+              </div>
+            </button>
+          </a>
+        </div>
+      </div>
+
+      <audio
+        class="best-part-song js-best-part"
+        src="audio/best-part.mp3"
+        loop
+      ></audio>
+    </header>
+    <main>
+      <h1 class="timeline-header">Journey Timeline</h1>
+      <section class="beginning-section">
+        <div class="start-date-part">
+          <div class="date-container">
+            <span class="start-date">October 3, 2025</span>
+          </div>
+
+          <p class="date-desc">When it all started</p>
+        </div>
+        <div class="current-date-part">
+          <div class="date-container">
+            <span class="start-date js-today">December 27, 2026</span>
+          </div>
+          <p class="date-desc">Where we are now</p>
+        </div>
+      </section>
+      <div class="other-timeline js-other-timeline"></div>
+    </main>
+    <script src="scripts/timeline.js" type="module"></script>
+  </body>
+</html>

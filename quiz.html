@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/general.css" />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/quiz.css" />
+    <title>Relationship Quiz</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="left-section">
+          <div class="glow-wrap">
+            <div class="twin-heart-icon"></div>
+          </div>
+
+          <div class="title">
+            <h1>Relationship Quiz</h1>
+            <p>Evaluate how much you know our relationship</p>
+          </div>
+        </div>
+        <div class="right-section">
+          <button class="music-toggle-btn js-music-btn">
+            <div class="glow-wrap">
+              <div class="music-icon-off js-music-icon"></div>
+            </div>
+          </button>
+          <a href="welcome.html">
+            <button class="back-btn">
+              <div class="glow-wrap">
+                <div class="back-icon"></div>
+              </div>
+            </button>
+          </a>
+        </div>
+      </div>
+
+      <audio
+        class="best-part-song js-best-part"
+        src="audio/best-part.mp3"
+        loop
+      ></audio>
+    </header>
+    <main>
+      <h1>Pick Your Questionnaire</h1>
+      <a href="easy-quiz.html">
+        <div class="difficulty-option">
+          <div class="icon-container">
+            <div class="glow-wrap">
+              <div class="guage-icon easy-level-guage"></div>
+            </div>
+          </div>
+          <div class="questionnaire-details">
+            <p class="level-title">
+              <span class="easy-level">EASY</span> - The familiar stuff
+            </p>
+            <div class="text-container">
+              <div class="glow-wrap">
+                <div class="heart-bullet"></div>
+              </div>
+              <p class="level-description">
+                A few simple questions about us and the little things we share.
+              </p>
+            </div>
+            <div class="text-container">
+              <div class="glow-wrap">
+                <div class="heart-bullet"></div>
+              </div>
+              <p class="level-items">10 Items</p>
+            </div>
+            <div class="text-container">
+              <div class="glow-wrap">
+                <div class="heart-bullet"></div>
+              </div>
+              <p class="level-completion js-completion"></p>
+            </div>
+          </div>
+        </div>
+      </a>
+    </main>
+
+    <script src="scripts/quiz-home.js" type="module"></script>
+  </body>
+</html>

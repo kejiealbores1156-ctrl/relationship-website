@@ -1,0 +1,228 @@
+.twin-heart-icon {
+    width: 30px;
+    height: 30px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/mails.svg") center / contain no-repeat;
+    mask: url("../icons/mails.svg") center / contain no-repeat;
+
+}
+main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+.mail-option::before,
+.letter-dialog::before {
+    content: "";
+    padding: 1px;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border-radius: inherit;
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        transparent,
+        #a9c7e88a,
+        transparent,
+        #a9c7e88a,
+        transparent
+    );
+    mask: linear-gradient(white 0 0) content-box,
+            linear-gradient(white 0 0);
+    mask-composite: exclude;
+    pointer-events: none;
+}
+.icon-container::after,
+.dialog-header::after,
+.summary-title::after {
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 1px;
+    left: 0;
+    bottom: 0;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #A9C7E8 20%,
+        #A9C7E8 80%,
+        transparent
+    )
+}
+.mail-option {
+    display: flex;
+    justify-content: space-around;
+    border-radius: 20px;
+    flex-direction: column;
+    align-items: center;
+    aspect-ratio: 1/1.5;
+    position: relative;
+    background-color: #1B2D49;
+    padding: 10px;
+}
+.icon-container {
+    box-sizing: content-box;
+    height: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    width: 100%;
+    padding-bottom: 15px;
+}
+.mail-icon {
+    width: 40px;
+    height: 40px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/mail.svg") center / contain no-repeat;
+    mask: url("../icons/mail.svg") center / contain no-repeat;
+
+}
+.mail-date {
+    color: #A9C7E8;
+    filter: drop-shadow(0 0 8px #A9C7E8);
+    font-size: 12px;
+    font-weight: 600;
+    text-align: center;
+}
+.letter-dialog[open] {
+    width: 80%;
+    height: 80dvh;
+    outline: none;
+    background-color: #1B2D49;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    border: none;
+    border-radius: 20px;
+    padding-top: 75px;
+    overflow: visible;
+   
+}
+body:has(dialog[open]) {
+    overflow: hidden;
+}
+.dialog-header {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    position: relative;
+    padding-bottom: 15px;
+}
+.mail-icon-open {
+    width: 25px;
+    height: 25px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/mail-open.svg") center / contain no-repeat;
+    mask: url("../icons/mail-open.svg") center / contain no-repeat;
+}
+.close-icon {
+    width: 17px;
+    height: 17px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/x.svg") center / contain no-repeat;
+    mask: url("../icons/x.svg") center / contain no-repeat;
+}
+.dialog-title {
+    color: #A9C7E8;
+    filter: drop-shadow(0 0 10px #A9C7E8);
+    font-size: 13px;
+    font-weight: 600;
+    border-left: solid 1px #D9E8F7;
+    padding-left: 10px;
+}
+.close-icon {
+    position: absolute;
+    top: -8px;
+    right: -10px;
+}
+.dialog-header-container {
+    position: absolute;
+    top: 15px;
+    left: 15px;
+    right: 15px;
+    background-color: #1B2D49;
+}
+.aiko-letter {
+    background-color: #16253d;
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.3);
+}
+
+.aiko-letter::details-content {
+    height: 0;
+    overflow: clip;
+    content-visibility: hidden;
+    transition:
+        height 0.4s ease,
+        content-visibility 0.4s allow-discrete;
+    interpolate-size: allow-keywords;
+}
+
+.aiko-letter[open]::details-content {
+    height: auto;
+    content-visibility: visible;
+}
+
+.summary-title {
+    color:#A9C7E8;
+    filter: drop-shadow(0 0 8px #A9C7E8);
+    font-size: 13px;
+    font-family: 'playfair display', serif;
+    font-weight: 600;
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+   
+}
+.summary-title::before {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background-color: #A9C7E8;
+    display: block;
+
+    -webkit-mask: url("../icons/scribble-heart-stroke-plotcaster.svg") center / contain no-repeat;
+    mask: url("../icons/scribble-heart-stroke-plotcaster.svg") center / contain no-repeat;
+}
+.aiko-letter[open] .summary-title::before {
+    content: "";
+    width: 15px;
+    height: 15px;
+    background-color: #A9C7E8;
+    display: block;
+
+    -webkit-mask: url("../icons/scribble-heart-classic-plotcaster.svg") center / contain no-repeat;
+    mask: url("../icons/scribble-heart-classic-plotcaster.svg") center / contain no-repeat;
+}
+.letter-message {
+    color: #6685AB;
+    font-size: 11px;
+    font-weight: 600;
+    text-indent: 30px;
+    text-align: justify;
+}
+
+.letter-content {
+    
+    padding: 5px;
+    padding-top: 0px;
+    height: 300px;
+    overflow-y: auto;
+    margin-top: 10px;
+}
+.aiko-letter[open] .letter-content {
+    grid-template-rows: 1fr;
+}
+.main-letters {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}

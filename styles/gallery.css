@@ -1,0 +1,305 @@
+input {
+    outline: none;
+}
+.twin-heart-icon {
+    width: 30px;
+    height: 30px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/images.svg") center / contain no-repeat;
+    mask: url("../icons/images.svg") center / contain no-repeat;
+
+}
+.header::after {
+    content: "";
+    width: 100%;
+    height: 1px;
+    left: 0;
+    position: absolute;
+    bottom: 0;
+    background: linear-gradient(
+        to right,
+        transparent,
+        #A9C7E8 20%,
+        #A9C7E8 80%, 
+        transparent
+    );
+}
+.image-polaroid::before,
+.input-dialog::before,
+.submit-btn::before,
+.no-image-preview::before {
+    content: "";
+    width: 100%;
+    position: absolute;
+    left: 0;
+    top: 0;
+    padding: 1px;
+    inset: 0;
+    border-radius: inherit;
+
+    background: linear-gradient(
+        135deg,
+        transparent,
+        #a9c7e88a,
+        transparent,
+        #a9c7e88a,
+        transparent
+    );
+    mask: linear-gradient(white 0 0) content-box,
+            linear-gradient(white 0 0);
+    mask-composite: exclude;
+}
+.picture-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    
+}
+main {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: 100%;
+    gap: 10px;
+}
+.image-polaroid {
+    aspect-ratio: 1/1.5;
+    border: none;
+    display: flex;
+    flex-direction: column;
+    
+    align-items: center;
+    padding: 10px;
+    border-radius: 15px;
+    position: relative;
+    background-color: #1B2D49;
+    justify-content: space-between;
+}
+.picture-container,
+.add-container {
+    aspect-ratio: 1/1;
+    width: 100%;
+    border-radius: inherit;
+    overflow: hidden;
+    background-color: #14233d;
+}
+.add-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.picture-details {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 5px;
+    gap: 3px;
+}
+.picture-title {
+    color: #A9C7E8;
+    font-family: 'playfair display', serif;
+    font-size: 11px;
+    font-weight: 600;
+    filter: drop-shadow(0 0 8px #A9C7E8);
+    text-align: center;
+    line-height: 13px;
+
+}
+.picture-date {
+    color: #6685AB;
+    font-size: 10px;
+    font-weight: bold;
+}
+.add-icon {
+    width: 25px;
+    height: 25px;
+    
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/square-plus.svg") center / contain no-repeat;
+    mask: url("../icons/square-plus.svg") center / contain no-repeat;
+}
+.add-title {
+    color: #A9C7E8;
+    font-size: 13px;
+    font-weight: 700;
+    filter: drop-shadow(0 0 8px #A9C7E8);
+    margin-bottom: 10px;
+}
+.input-dialog[open] {
+    overflow: visible;
+    outline: none;
+    width: 80%;
+    position: fixed;
+    top: 50%;
+    transform: translateY(-50%);
+    background-color: #1B2D49;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+.add-polaroid-icon {
+    width: 25px;
+    height: 25px;
+    
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/list-plus.svg") center / contain no-repeat;
+    mask: url("../icons/list-plus.svg") center / contain no-repeat;
+}
+.input-dialog .header {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    width: 100%;
+    position: relative;
+    padding-bottom: 10px;
+} 
+.input-dialog .header-title {
+    color: #A9C7E8;
+    font-weight: bold;
+    font-size: 14px;
+    filter: drop-shadow(0 0 8px #A9C7E8);
+    border-left: solid 1px #D9E8F7;
+    padding-left: 10px;
+}
+.inputs-container {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+
+}
+.title-input-container,
+.image-input-container,
+.date-input-container {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.input-label {
+    color: #A9C7E8;
+    font-size: 9px;
+    font-weight: 600;
+    filter: drop-shadow(0 0 6px #A9C7E8);
+}
+.title-input {
+    background-color: #344D70;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    font-size: 10px;
+    color:#D9E8F7;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    position: relative;
+}
+.title-input::placeholder {
+    color: #d9e8f785;
+}
+.input-image {
+    display: none;
+}
+.upload-image,
+.date-input {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #344D70;
+     box-shadow: 0 0 5px rgba(0, 0, 0, 0.3);
+    padding: 10px;
+    font-size: 10px;
+    color: #d9e8f785;
+    font-weight: 700;
+    border-radius: 10px;
+    position: relative;
+    border: none;
+    width: 100%;
+    transition: all 0.2s ease;
+}
+.date-input::-webkit-calendar-picker-indicator {
+    filter: invert(91%) sepia(12%) saturate(475%)
+            hue-rotate(177deg) brightness(102%) contrast(97%);
+}
+.bottom-input-container div {
+    flex: 1;
+}
+.bottom-input-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+.submit-btn {
+    background-color: #344D70;
+    border: none;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 700;
+    padding: 10px 25px;
+    position: relative;
+    color:#D9E8F7;
+    margin-top: 20px;
+    box-shadow: 0 0 7px rgba(0, 0, 0, 0.3);
+    transition: all 0.2s ease;
+}
+.submit-btn:active,
+.upload-image:active {
+    background-color:#23395c;
+}
+.close-icon {
+    width: 17px;
+    height: 17px;
+    
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/x.svg") center / contain no-repeat;
+    mask: url("../icons/x.svg") center / contain no-repeat;
+}
+.close-icon {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+}
+.preview-container {
+    width: 100%;
+}
+.no-image-preview {
+    width: 125px;
+    height: 150px;
+    background-color:#16253f;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-around;
+    border-radius: 20px;
+    position: relative;
+}
+.image-icon {
+    width: 40px;
+    height: 40px;
+    
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/image.svg") center / contain no-repeat;
+    mask: url("../icons/image.svg") center / contain no-repeat;
+}
+.preview-title {
+    font-size: 13px;
+    color: #A9C7E8;
+    filter: drop-shadow(0 0 8px #A9C7E8);
+    font-weight: 600;
+
+}
+.image-preview {
+    max-width: 125px;
+    max-height: 165px;
+    width: auto;
+    height: auto;
+    object-fit: contain;
+    border-radius: 20px;
+}

@@ -1,0 +1,154 @@
+.twin-heart-icon {
+    width: 25px;
+    height: 25px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/notebook-text.svg") center / contain no-repeat;
+    mask: url("../icons/notebook-text.svg") center / contain no-repeat;
+
+}
+.guage-icon {
+    width: 30px;
+    height: 30px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/gauge.svg") center / contain no-repeat;
+    mask: url("../icons/gauge.svg") center / contain no-repeat;
+
+}
+.difficulty-option::before,
+.return-btn::before {
+    content: "";
+    width: 100%;
+    inset: 0;
+    padding: 1px;
+    position: absolute;
+    border-radius: inherit;
+    left: 0;
+    top: 0;
+    background: linear-gradient(
+        135deg,
+        transparent,
+        #A9C7E8,
+        transparent,
+        #A9C7E8,
+        transparent
+    );
+    mask: linear-gradient(white 0 0) content-box,
+    linear-gradient(white 0 0);
+    mask-composite: exclude;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.difficulty-option {
+    display: flex;
+    gap: 10px;
+    background-color: #1B2D49;
+    border-radius: 20px;
+    position: relative;
+    padding: 10px;
+    filter: brightness(1);
+    transition: filter 0.15s ease;
+}
+.icon-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex: 1;
+    background-color: #182741;
+    border-radius: 15px 4px 4px 15px;
+}
+.questionnaire-details {
+    flex: 2;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    gap: 5px;
+    height: 100px;
+}
+main h1 {
+    font-family: 'playfair display', serif;
+    font-size: 16px;
+    filter: drop-shadow(0 0 10px #A9C7E8);
+    color: #A9C7E8;
+    font-style: italic;
+}
+.level-title {
+    color: #A9C7E8;
+    font-weight: 700;
+    font-size: 13px;
+    filter: drop-shadow(0 0 8px #A9C7E8);
+}
+.level {
+    color: #79C99E;
+    
+}
+.level-description,
+.level-items,
+.level-completion {
+    color: #6685AB;
+    font-size: 9px;
+}
+.heart-bullet {
+     width: 10px;
+    height: 10px;
+    background-color: #A9C7E8;
+
+    -webkit-mask: url("../icons/scribble-heart-classic-plotcaster.svg") center / contain no-repeat;
+    mask: url("../icons/scribble-heart-classic-plotcaster.svg") center / contain no-repeat;
+}
+.text-container {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+.easy-level,
+.high-completion {
+    color: #79C99E;
+}
+.high-completion {
+    font-weight: 600;
+    filter: drop-shadow(0 0 5px #79C99E);
+}
+.easy-level-guage {
+    background-color: #79C99E;
+}
+.difficulty-option:active {
+    filter: brightness(0.8);
+}
+.high-remark {
+    color: #72C99A;
+    filter: drop-shadow(0 0 7px #72C99A);
+    font-weight: 600;
+}
+.mid-remark {
+    color: #E8B968;
+    filter: drop-shadow(0 0 7px #E8B968);
+    font-weight: 600;
+}
+.low-remark {
+    color: #E87979;
+    filter: drop-shadow(0 0 7px #E87979);
+    font-weight: 600;
+}
+.return-btn {
+    background-color: #1B2D49;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+    padding: 10px 20px;
+    border-radius: 10px;
+    position: relative;
+    font-size: 11px;
+    color: #A9C7E8;
+    font-weight: bold;
+    margin-top: 20px;
+    border: none;
+}
+.return-container {
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}

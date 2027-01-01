@@ -1,0 +1,19 @@
+Color Pallette:
+#101D33
+#1B2D49
+#344D70
+#6685AB
+#A9C7E8
+#D9E8F7
+#F1F5FA
+#AAB8CB
+
+Main BG: #101D33
+Element Background: #1B2D49
+Element Borders:
+    Normal: #A9C7E8
+    Lighter: #D9E8F7
+Main Text: #A9C7E8
+Secondary Text: #6685AB
+Glow: (same color)
+Icons:  #A9C7E8

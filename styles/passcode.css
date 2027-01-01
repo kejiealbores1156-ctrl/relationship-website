@@ -1,0 +1,219 @@
+/*
+color palette:
+    main header: rgb(46, 46, 110)
+    sub header: #4775b9
+    icons: #4775b9
+    background: rgb(255, 251, 231)
+    element background: white
+    text: #264779
+    sub-element: #5c86c4
+*/
+* {
+    box-sizing: border-box;
+}
+a {
+    font-style: none;
+    text-decoration: none;
+    width: 100%;
+    -webkit-tap-highlight-color: transparent;
+    display: flex;
+    justify-content: center;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    margin: 0;
+    font-family: "DM Sans", sans-serif;
+    background-color: #101D33;
+    gap: 10px;
+}
+h1, h2, p {
+    margin: 0;
+}
+header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 2px;
+    margin-bottom: 5px;
+}
+header .lock-icon {
+    width: 60px;
+    height: 60px;
+    color: #A9C7E8;
+    margin-bottom: 6px;
+    filter: drop-shadow(0 0 10px #A9C7E8)
+}
+header h1 {
+    font-size: 11px;
+    font-weight: 500;
+    color: #6685AB;
+}
+.main-header {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 3px;
+
+}
+.main-header svg {
+    width: 15px;
+    height: 18px;
+    color: #A9C7E8;
+    filter: drop-shadow(0 0 3px #A9C7E8)
+}
+.main-header h2 {
+    color:  #A9C7E8;
+    font-size: 30px;
+    filter: drop-shadow(0 0 5px #A9C7E8);
+    font-family: "Playfair Display", serif;
+    font-weight: 600;
+    font-style: italic;
+}
+.description {
+    font-size: 12px;
+    color:#6685AB;
+}
+main {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+    align-items: center;
+}
+.inputs-container {
+    display: flex;
+    gap: 8px;
+    width: min(100vw, 190px);
+    height: 50px;
+    margin-bottom: 10px;
+}
+.css-input-box {
+    flex: 1;
+    min-width: 0;
+    height: 100%;
+    border-radius: 10px;
+    border: solid 1px #d9e8f700;
+    box-shadow: 0 0 5px #6685ab00,
+                inset 0 0 5px #6685ab00;
+    outline: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:  #1B2D49;
+    
+    transition: all 0.3s ease;
+}
+.active-input {
+    border: solid 1px #D9E8F7;
+    box-shadow: 0 0 5px #6685AB,
+                inset 0 0 5px #6685AB;
+}
+.css-input {
+    font-weight: bold;
+    color: #F1F5FA;
+    opacity: 1;
+    transition: opacity 0.6s;
+}
+.error-input {
+    background-color: rgb(240, 91, 91);
+}
+.correct-input {
+    background-color: rgb(91, 240, 111);
+}
+.disappear-input {
+    opacity: 0;
+}
+.passcode-keyboard {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    width: min(100vw, 300px);
+    gap: 7px;
+    margin: 5px;
+}
+.passcode-keyboard button {
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color:  #1B2D49;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 0 0 5px #6685AB,
+                inset 0 0 5px #6685AB;
+    color:#A9C7E8;
+    font-weight: 700;
+    border: solid 1px #A9C7E8;
+    
+    transition: background-color 0.3s ease;
+}
+.passcode-keyboard button:active {
+    background-color: #D9E8F7;
+}
+.passcode-keyboard button svg {
+    width: 20px;
+    height: 20px;
+}
+footer {
+    font-size: 11px;
+    font-style: italic;
+    color: #6685AB;
+}
+.success-popup[open] {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    align-items: center;
+    outline: none;
+    border: none;
+    border-radius: 20px;
+    box-shadow: 0 0 5px rgba(0, 0, 0, 0.4);
+    width: min(100%, 350px);
+    padding: 30px;
+    background-color:#1B2D49;
+}
+.open-lock-icon {
+    width: 70px;
+    height: 70px; 
+    color: #A9C7E8;
+    filter: drop-shadow(0 0 10px #A9C7E8);
+}
+.success-msg {
+    color: #A9C7E8;
+    font-size: 12px;
+    font-style: italic;
+    font-weight: 600;
+}
+.success-desc {
+    color: #6685AB;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 5px;
+    margin-bottom: 15px;
+}
+.success-desc .word {
+    color: #A9C7E8;
+    font-weight: bold;
+}
+.proceed-btn {
+    background-color: #344D70;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    padding: 15px;
+    font-weight: 700;
+    border: solid 1px #A9C7E8;
+    box-shadow: 0 0 3px #A9C7E8,
+                inset 0 0 3px #A9C7E8;
+    border-radius: 50px;
+    width: 90%;
+    color: #A9C7E8;
+    gap: 10px;
+}
+.proceed-btn svg {
+    width: 15px;
+    height: 15px;
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 240 100"
+     width="480" height="200"
+     fill="none">
+  <g stroke="#D9A8C7" stroke-width="1.6"
+     stroke-linecap="round" stroke-linejoin="round" opacity="0.9">
+    <!-- Long, loose hand-drawn flourish along the bottom -->
+    <path d="M 34,39
+             C 19,40 8,49 13,61
+             C 19,76 48,82 76,73
+             C 96,67 111,60 128,65
+             C 139,68 145,77 158,76" />
+    <!-- Sweeping curve rising around the right-hand photo -->
+    
+  </g>
+</svg>

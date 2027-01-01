@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/general.css" />
+    <link rel="stylesheet" href="styles/header.css" />
+    <link rel="stylesheet" href="styles/gallery.css" />
+    <title>Our Online Gallery</title>
+  </head>
+  <body>
+    <header>
+      <div class="header-container">
+        <div class="left-section">
+          <div class="glow-wrap">
+            <div class="twin-heart-icon"></div>
+          </div>
+
+          <div class="title">
+            <h1>Our Online Gallery</h1>
+            <p>A COLLECTION OF OUR ADVENTURES</p>
+          </div>
+        </div>
+        <div class="right-section">
+          <button class="music-toggle-btn js-music-btn">
+            <div class="glow-wrap">
+              <div class="music-icon-off js-music-icon"></div>
+            </div>
+          </button>
+          <a href="welcome.html">
+            <button class="back-btn">
+              <div class="glow-wrap">
+                <div class="back-icon"></div>
+              </div>
+            </button>
+          </a>
+        </div>
+      </div>
+
+      <audio
+        class="best-part-song js-best-part"
+        src="audio/best-part.mp3"
+        loop
+      ></audio>
+    </header>
+    <main></main>
+    <dialog class="input-dialog js-input-dialog">
+      <div class="close-icon js-close-icon"></div>
+      <div class="header">
+        <div class="glow-wrap">
+          <div class="add-polaroid-icon"></div>
+        </div>
+        <p class="header-title">Submit polaroid details</p>
+      </div>
+      <div class="inputs-container">
+        <div class="title-input-container">
+          <p class="input-label">Caption</p>
+          <input
+            type="text"
+            class="title-input js-title-input"
+            placeholder="Enter your caption"
+          />
+        </div>
+
+        <div class="bottom-input-container">
+          <div class="image-input-container">
+            <p class="input-label">Photo</p>
+            <label for="image-upload" class="upload-image"
+              >Choose your image</label
+            >
+            <input
+              type="file"
+              id="image-upload"
+              class="input-image js-image-input"
+              accept="image/*"
+            />
+          </div>
+          <div class="date-input-container">
+            <p class="input-label">Date</p>
+            <input type="date" class="date-input js-date-input" />
+          </div>
+        </div>
+      </div>
+      <div class="preview-container js-preview-container">
+        <div class="no-image-preview">
+          <div class="glow-wrap preview-image-container">
+            <div class="image-icon"></div>
+          </div>
+          <p class="preview-title">Your Photo</p>
+        </div>
+      </div>
+      <button class="submit-btn js-submit-btn">Add to Gallery</button>
+    </dialog>
+    <footer></footer>
+
+    <script src="scripts/gallery.js" type="module"></script>
+  </body>
+</html>
